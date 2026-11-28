@@ -26,7 +26,7 @@ contactForm.addEventListener("submit", function (event) {
         return;
     }
 
-    if (!email.includes("@") || !email.includes(".")) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
         alert("Please enter a valid email address.");
         return;
     }
