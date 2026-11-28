@@ -1,20 +1,20 @@
-// Dark mode functionality
+// Dark and light mode toggle
 const themeButton = document.getElementById("themeToggle");
 
-themeButton.addEventListener("click", function() {
-    document.body.classList.toggle("dark-mode");
+themeButton.addEventListener("click", function () {
+    document.body.classList.toggle("light-mode");
 
-    if (document.body.classList.contains("dark-mode")) {
-        themeButton.textContent = "Light Mode";
-    } else {
+    if (document.body.classList.contains("light-mode")) {
         themeButton.textContent = "Dark Mode";
+    } else {
+        themeButton.textContent = "Light Mode";
     }
 });
 
 // Contact form validation
 const contactForm = document.getElementById("contactForm");
 
-contactForm.addEventListener("submit", function(event) {
+contactForm.addEventListener("submit", function (event) {
     event.preventDefault();
 
     const name = document.getElementById("name").value.trim();
@@ -31,7 +31,6 @@ contactForm.addEventListener("submit", function(event) {
         return;
     }
 
-    alert("Thank you, " + name + "! Your form has been validated.");
-
+    alert("Thank you, " + name + "! Your message has been validated.");
     contactForm.reset();
 });
