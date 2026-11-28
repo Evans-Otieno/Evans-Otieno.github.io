@@ -3,17 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Evance Otieno | Portfolio</title>
+    <title>Evance Otieno | Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
 <header>
-    <nav>
-        <h2>Evance Otieno</h2>
+    <nav class="navbar">
+        <h2 class="logo">Evance<span>.</span></h2>
 
-        <ul>
+        <ul class="nav-links">
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -21,77 +20,80 @@
             <li><a href="#contact">Contact</a></li>
         </ul>
 
-        <button id="themeToggle">Dark Mode</button>
+        <button id="themeToggle">Light Mode</button>
     </nav>
 </header>
 
-<section id="home">
-    <h1>Hello, I'm Evance Otieno</h1>
-    <h3>Computer Science Student</h3>
-
-    <p>
-        Welcome to my personal portfolio website.
-        I am a passionate Computer Science student
-        interested in web development and technology.
-    </p>
-
-    <a href="#about" class="btn">Learn More About Me</a>
-</section>
-
-<section id="about">
-    <h2>About Me</h2>
-
-    <p>
-        I am a second-year Bachelor of Science in
-        Computer Science student at Jaramogi Oginga
-        Odinga University of Science and Technology.
-        I am developing my skills in web development
-        and programming.
-    </p>
-</section>
-
-<section id="skills">
-    <h2>My Skills</h2>
-
-    <div class="skills-list">
-        <div>HTML</div>
-        <div>CSS</div>
-        <div>JavaScript</div>
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Evance Otieno</span></h1>
+        <h2>Computer Science Student & Aspiring Developer</h2>
+        <p>
+            I am passionate about technology, web development,
+            programming and creating solutions through software.
+        </p>
+        <a href="#about" class="btn">Discover More</a>
     </div>
 </section>
 
-<section id="projects">
-    <h2>My Projects</h2>
-
-    <p>My academic and personal projects will be displayed here.</p>
-
+<section id="about" class="section">
+    <h2>About <span>Me</span></h2>
     <p>
-        Group Project:
-        <a href="#" target="_blank">Add group project link</a>
+        I am a second-year Bachelor of Science in Computer Science
+        student at Jaramogi Oginga Odinga University of Science
+        and Technology. I am developing my skills in web development,
+        programming and computer technology.
     </p>
 </section>
 
-<section id="contact">
-    <h2>Contact Me</h2>
+<section id="skills" class="section">
+    <h2>My <span>Skills</span></h2>
 
-    <form id="contactForm">
+    <div class="cards">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Building website structures.</p>
+        </div>
 
-        <label for="name">Full Name</label>
-        <input type="text" id="name" required>
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Designing attractive websites.</p>
+        </div>
 
-        <label for="email">Email Address</label>
-        <input type="email" id="email" required>
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Creating interactive web pages.</p>
+        </div>
 
-        <label for="message">Message</label>
-        <textarea id="message" required></textarea>
+        <div class="card">
+            <h3>Programming</h3>
+            <p>Developing problem-solving skills.</p>
+        </div>
+    </div>
+</section>
 
-        <button type="submit">Send Message</button>
+<section id="projects" class="section">
+    <h2>My <span>Projects</span></h2>
 
-    </form>
+    <div class="cards">
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website built using HTML, CSS and JavaScript.</p>
+        </div>
 
-    <p>Email: Add your email address</p>
-    <p>GitHub: Add your GitHub profile link</p>
-    <p>LinkedIn: Add your LinkedIn profile link</p>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Exploring modern web technologies and design.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact <span>Me</span></h2>
+    <p>Thank you for visiting my portfolio.</p>
+    <p>Email: Add your email address here</p>
+    <p>GitHub: github.com/Evans-Otieno</p>
 </section>
 
 <footer>
@@ -99,6 +101,5 @@
 </footer>
 
 <script src="script.js"></script>
-
 </body>
 </html>
