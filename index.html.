@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evance Otieno | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Evance Otieno</h2>
+
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeToggle">Dark Mode</button>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Hello, I'm Evance Otieno</h1>
+    <h3>Computer Science Student</h3>
+
+    <p>
+        Welcome to my personal portfolio website.
+        I am a passionate Computer Science student
+        interested in web development and technology.
+    </p>
+
+    <a href="#about" class="btn">Learn More About Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a second-year Bachelor of Science in
+        Computer Science student at Jaramogi Oginga
+        Odinga University of Science and Technology.
+        I am developing my skills in web development
+        and programming.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-list">
+        <div>HTML</div>
+        <div>CSS</div>
+        <div>JavaScript</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <p>My academic and personal projects will be displayed here.</p>
+
+    <p>
+        Group Project:
+        <a href="#" target="_blank">Add group project link</a>
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p>Email: Add your email address</p>
+    <p>GitHub: Add your GitHub profile link</p>
+    <p>LinkedIn: Add your LinkedIn profile link</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Evance Otieno. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
